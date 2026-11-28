@@ -11,7 +11,7 @@
     "gestao": 90
   },
   "launchEnabled": true,
-  "apiOrigin": "https://baskets-cord-woods-eau.trycloudflare.com",
+  "apiOrigin": "https://navigate-panels-cia-hazards.trycloudflare.com",
   "paymentMode": "wallet",
   "coinPack": 500
 }
