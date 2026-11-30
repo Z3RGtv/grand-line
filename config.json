@@ -10,7 +10,7 @@
     "aliancas": 90,
     "gestao": 90
   },
-  "launchEnabled": true,
+  "launchEnabled": false,
   "apiOrigin": "https://canal-considerations-anytime-implementing.trycloudflare.com",
   "paymentMode": "wallet",
   "coinPack": 500
